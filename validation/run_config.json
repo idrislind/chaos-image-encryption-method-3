@@ -1,0 +1,45 @@
+{
+  "version": "method-3-lorenz-v1",
+  "dataset": "synthetic",
+  "crypto": [
+    "rsa",
+    "ecc"
+  ],
+  "repeat": 1,
+  "trials": 3,
+  "seed": 42,
+  "robustness": true,
+  "robustness_limit": 7,
+  "save_images": true,
+  "manifest": [
+    {
+      "path": "gradient.png",
+      "size": 96,
+      "sha256": "ece72b4be67dda26e81f2f89a18bfcbe883227b16b370de0e1b190f740817470"
+    },
+    {
+      "path": "la.png",
+      "size": 370,
+      "sha256": "5e79856b71346538c599f5e78d289ff6139a180f25dc9bda1cf1800cce7327cf"
+    },
+    {
+      "path": "rgb.png",
+      "size": 297,
+      "sha256": "a60d151d0c6d601fbdde826835c2c650a1a6f8f3222f2455feb9468db55fd3e3"
+    }
+  ],
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "cpu": "",
+  "logical_cpus": 5,
+  "ram_gib": 5.808490753173828,
+  "packages": {
+    "numpy": "2.3.5",
+    "numba": "0.65.1",
+    "cryptography": "46.0.4",
+    "Pillow": "12.3.0",
+    "scikit-image": "0.26.0",
+    "psutil": "7.2.2"
+  }
+}

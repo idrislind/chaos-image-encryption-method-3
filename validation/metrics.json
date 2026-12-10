@@ -1,0 +1,19 @@
+{
+  "entropy_original": 7.0,
+  "entropy_encrypted": 7.9964417914245844,
+  "correlation_original": {
+    "h": 0.9843340968586354,
+    "v": 0.9843340968586348,
+    "d": 0.9687133709453052
+  },
+  "correlation_encrypted": {
+    "h": 0.0010519242581317227,
+    "v": -0.001976580805215283,
+    "d": 0.0009311471191557583
+  },
+  "mse_decrypted": 0.0,
+  "psnr_decrypted_db": Infinity,
+  "ssim_decrypted": 1.0,
+  "pixel_equal": true,
+  "pixel_error_rate": 0.0
+}

@@ -1,0 +1,8 @@
+numpy>=1.26,<2.5
+numba>=0.61,<0.66
+cryptography>=43,<48
+Pillow>=11,<13
+scikit-image>=0.24,<0.27
+psutil>=6,<8
+matplotlib>=3.9,<4
+pytest>=8,<10
